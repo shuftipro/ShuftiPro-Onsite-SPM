@@ -3,9 +3,9 @@
 import PackageDescription
 
 let frameworkRepo = "ShuftiPro-Onsite-SPM"
-let version = "1.4.9"
+let version = "1.5.0"
 let frameworkZip = "ShuftiPro.xcframework.zip"
-let checksumValue = "b63e5982770896b324f9eb6a362437e7ce02d64e20ff717abd275b89bae29200"
+let checksumValue = "687916a11cf9d13a850313973f0ece885b609d76c0fd780d98a62ca0b76746ce"
 let package = Package(
     name: "ShuftiPro-Onsite-SPM",
     platforms: [
